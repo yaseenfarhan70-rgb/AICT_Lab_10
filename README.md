@@ -1,23 +1,12 @@
-# AICT Lab 10 - HTML Links
+# AICT Lab 10 - Alternate Practice Version
 
-Student: Muhammad Yaseen Farhan
+Two separate beginner HTML/CSS websites for the Lab 10 exercises. No JavaScript or frameworks.
 
-This project contains both Lab 10 exercises using basic HTML and external CSS. No JavaScript, frameworks or installation is required.
+- Exercise 1: Gadget Corner (Home, Our Products, Gallery, About). Three original SVG illustrations and two short, local MP4 slideshow clips.
+- Exercise 2: My Personal Portfolio (Home, Experience, Qualification, Personal Detail, Contact). External Facebook, LinkedIn and Twitter links.
 
-## Exercise 1 - Tech World
-- Home, Our Products, Gallery and About pages
-- Three original technology illustrations and two short educational MP4 slideshow videos, stored locally
-- External CSS for text, fonts, borders, spacing and link states
+## Run
+Download or clone this branch and open index.html in a browser. Each site also has its own index.html and external style.css.
 
-## Exercise 2 - My Profile
-- Home, Experience, Qualification, Personal Detail and Contact pages
-- Navigation links connect all five pages
-- Facebook, LinkedIn and Twitter links open in a new tab
-- **Before submission:** replace the three social platform homepage URLs in `Exercise-2/contact.html` with your actual public profile URLs and remove the note below the links. Actual profile URLs were not supplied. Review the profile text before publishing.
-
-## How to run
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
-3. Select either exercise. All images and videos are included locally.
-
-The extra root index is just a launcher. Each exercise also has its own `index.html` file and can be opened independently.
+## Personalize
+Replace the bracketed sample fields in the About and profile pages with your own information. Replace the three homepage links in profile/contact.html with your actual social profile URLs. Review the code, customize it yourself, and follow the course's submission rules. This is a separate practice version; the main branch remains unchanged.
