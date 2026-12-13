@@ -8,5 +8,5 @@ Two separate beginner HTML/CSS websites for the Lab 10 exercises. No JavaScript 
 ## Run
 Download or clone this branch and open index.html in a browser. Each site also has its own index.html and external style.css.
 
-## Personalize
-Replace the bracketed sample fields in the About and profile pages with your own information. Replace the three homepage links in profile/contact.html with your actual social profile URLs. Review the code, customize it yourself, and follow the course's submission rules. This is a separate practice version; the main branch remains unchanged.
+## Sample profile
+Ali Ahmed is a fictional example student. The biographical details and education are illustrative, not verified information about a real person. The contact page links to the social platforms' homepages rather than inventing personal accounts. This is a separate practice version; the main branch remains unchanged.
